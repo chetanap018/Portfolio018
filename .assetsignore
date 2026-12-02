@@ -1,0 +1,7 @@
+README.md
+README.txt
+wrangler.jsonc
+.git/
+.github/
+.env*
+.dev.vars*
